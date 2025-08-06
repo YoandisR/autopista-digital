@@ -1,0 +1,18 @@
+[project]
+name = "autopista-digital"
+version = "3.3.0"
+authors = [
+  { name = "Yoandis Rodriguez", email = "curvadigital0@gmail.com" },
+]
+description = "Framework Ético para Gestión de Riesgos Sistémicos"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0-or-later" }
+
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project.urls]
+Homepage = "https://github.com/YoandisR/autopista-digital"
+"Manifiesto Ético" = "https://github.com/YoandisR/autopista-digital/blob/main/MANIFIESTO.md"
